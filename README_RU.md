@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="rurumiru — full-stack разработчик · BEAM · PHP · TypeScript" width="100%">
+<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/header.svg" alt="rurumiru — full-stack разработчик · BEAM · PHP · TypeScript" width="100%">
 
 <br>
 
@@ -8,7 +8,7 @@
 [![Telegram](https://img.shields.io/badge/TELEGRAM-@licht__re-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1020)](https://t.me/licht_re)
 [![Репозитории](https://img.shields.io/badge/КОД-github.com/rurumiru-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020)](https://github.com/rurumiru?tab=repositories)
 
-[English](README.md) &nbsp;·&nbsp; **Русский**
+[English](https://github.com/rurumiru/rurumiru/blob/main/README.md) &nbsp;·&nbsp; **Русский**
 
 </div>
 
