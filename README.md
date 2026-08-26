@@ -213,7 +213,11 @@ Everything ships bilingual or trilingual (**RU / EN / PT-BR**), documented, with
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake-dark.svg" alt="Contribution graph" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake.svg">
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake.svg" width="100%">
+</picture>
 
 </div>
 
