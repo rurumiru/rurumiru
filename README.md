@@ -1,106 +1,59 @@
+![rurumiru · Reading and publishing platforms](./assets/night.svg)
+
 <div align="center">
 
-<img src="./assets/header.svg" alt="rurumiru — full-stack engineer · PHP · TypeScript" width="100%">
-
-<br>
-
-[![Demo](https://img.shields.io/badge/LIVE-wp.xi.community-7C3AED?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=0B1020)](https://wp.xi.community/)
-[![Rurumi](https://img.shields.io/badge/RURUMI-rurumi.ru-FFCE46?style=for-the-badge&labelColor=0B1020)](https://rurumi.ru/)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-@licht__re-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1020)](https://t.me/licht_re)
-[![Repositories](https://img.shields.io/badge/CODE-github.com/rurumiru-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020)](https://github.com/rurumiru?tab=repositories)
-
-**English** &nbsp;·&nbsp; [Русский](https://github.com/rurumiru/rurumiru/blob/main/README_RU.md)
+**[Русский](./README_RU.md)** &nbsp; · &nbsp; **[Rurumi](https://rurumi.ru/)** &nbsp; · &nbsp; **[XI Novels](https://wp.xi.community/)** &nbsp; · &nbsp; **[Telegram](https://t.me/licht_re)**
 
 </div>
 
----
+I build tools for the people on both sides of a chapter. Readers can find a series and pick up where they left off. Authors and translation teams can edit drafts, schedule chapters and run their own libraries.
 
-## `whoami`
+## `01`  [Rurumi ↗](https://rurumi.ru/)
 
-I build **reading and publishing platforms** — and everything they stand on: the schema, the
-backend, the reader UI, the deploy pipeline, and the panel the operator actually logs into.
+**Laravel · Livewire** &nbsp; · &nbsp; Start with a genre, check the rankings or open a chapter straight from the updates feed.
 
-- **PHP · Laravel · WordPress** — when it has to land on someone else's hosting today, with an
-  admin panel and an editorial workflow that non-developers can run.
-- **TypeScript · Next.js** — when it has to be fast, SEO-visible and carry a rich editor.
+[![Rurumi homepage on desktop and mobile](./assets/rurumi-live.jpg)](https://rurumi.ru/)
 
-Everything ships bilingual or trilingual (**RU / EN / PT-BR**), documented, with screenshots in the repo.
+<div align="center">
 
----
+**[rurumi.ru ↗](https://rurumi.ru/)** &nbsp; · &nbsp; **[Source](https://github.com/rurumiru/novel-site-platform)** &nbsp; · &nbsp; **[Catalog](https://rurumi.ru/novels)** &nbsp; · &nbsp; **[Rankings](https://rurumi.ru/rankings)**
 
-## Live demos
+</div>
 
-### [XI Novels ↗](https://wp.xi.community/) · WordPress
+## `02`  [XI Novels ↗](https://wp.xi.community/)
 
-[![XI Novels · wp.xi.community](./assets/xi.svg)](https://wp.xi.community/)
+**WordPress · PHP** &nbsp; · &nbsp; A WordPress theme for serial fiction. Try the chapter reader with its built-in glossary, text-to-speech and EPUB export.
 
-Pick a novel from the rankings and open the first chapter. [wp.xi.community ↗](https://wp.xi.community/) · [GitHub](https://github.com/rurumiru/wordpress-novel-themes)
+[![XI Novels homepage on desktop and mobile](./assets/xi.jpg)](https://wp.xi.community/)
 
-### [Rurumi ↗](https://rurumi.ru/) · [GitHub](https://github.com/rurumiru/novel-site-platform)
+<div align="center">
 
-[![Rurumi · rurumi.ru](./assets/rurumi-live.svg)](https://rurumi.ru/)
+**[wp.xi.community ↗](https://wp.xi.community/)** &nbsp; · &nbsp; **[Source](https://github.com/rurumiru/wordpress-novel-themes)** &nbsp; · &nbsp; **[Releases](https://github.com/rurumiru/wordpress-novel-themes/releases)**
 
-Browse novels by genre, explore the rankings or jump straight into the latest chapter. [rurumi.ru ↗](https://rurumi.ru/)
+</div>
 
----
+## `03`  More projects
 
-## Stack
+| Project | What you can do with it |
+|:--|:--|
+| **[Chapter Cannon](https://github.com/rurumiru/ChapterCannon)** | Publish chapters in batches on tl.rulate.ru and calculate prices by text length. |
+| **[Novel Reader UI](https://github.com/rurumiru/novel-reader-ui)** | Try three reading themes and keep typography settings between visits. |
+| **[Joomla Novels](https://github.com/rurumiru/Joomla-Novel-Themes-Plugins)** | Set up a fiction library with Joomla themes and plugins. |
+| **[Longhand](https://github.com/rurumiru/longhand-blog)** | Turn Markdown posts into a static blog with GitHub Actions. |
+| **[Craftlane](https://github.com/rurumiru/Craftlane)** | Organize freelance work around contracts, milestones and payments. |
+| **[Wrenhouse Coffee](https://github.com/rurumiru/wrenhouse-coffee)** | Explore a café website built with plain HTML, CSS and JavaScript. |
 
-<table>
-<tr>
-<td><b>&nbsp;PHP&nbsp;</b></td>
-<td>
-<img src="https://img.shields.io/badge/PHP_8.2+-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
-<img src="https://img.shields.io/badge/Filament_3-FDAE4B?style=flat-square" alt="Filament">
-<img src="https://img.shields.io/badge/Livewire_3-FB70A9?style=flat-square&logo=livewire&logoColor=white" alt="Livewire">
-<img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Blade">
-<img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
-<img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer">
-</td>
-</tr>
-<tr>
-<td><b>&nbsp;Web&nbsp;</b></td>
-<td>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/React_19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React">
-<img src="https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind">
-<img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI">
-<img src="https://img.shields.io/badge/TipTap-000000?style=flat-square" alt="TipTap">
-<img src="https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JS">
-</td>
-</tr>
-<tr>
-<td><b>&nbsp;Data&nbsp;</b></td>
-<td>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL_%2F_MariaDB-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL / MariaDB">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
-<img src="https://img.shields.io/badge/Eloquent-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Eloquent">
-</td>
-</tr>
-<tr>
-<td><b>&nbsp;Infra&nbsp;</b></td>
-<td>
-<img src="https://img.shields.io/badge/Linux-1E293B?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="nginx">
-<img src="https://img.shields.io/badge/systemd-30B980?style=flat-square&logo=systemd&logoColor=white" alt="systemd">
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="S3">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</td>
-</tr>
-</table>
+[All repositories →](https://github.com/rurumiru?tab=repositories)
 
----
+## `04`  Tools & implementation
 
-## Under the hood
+![PHP](https://img.shields.io/badge/PHP-57418B?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-57418B?style=flat-square&logo=laravel&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-57418B?style=flat-square&logo=wordpress&logoColor=white) ![Filament](https://img.shields.io/badge/Filament-57418B?style=flat-square&logo=filament&logoColor=white)
 
-<details open>
+![TypeScript](https://img.shields.io/badge/TypeScript-863F69?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-863F69?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-863F69?style=flat-square&logo=next.js&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-863F69?style=flat-square&logo=livewire&logoColor=white)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-245469?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-245469?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-245469?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-245469?style=flat-square&logo=sqlite&logoColor=white)
+
+<details>
 <summary><b>&nbsp;Laravel &amp; WordPress</b></summary>
 
 <br>
@@ -143,54 +96,7 @@ Browse novels by genre, explore the rankings or jump straight into the latest ch
 
 </details>
 
----
-
-## Selected work
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[XI Novels / XI Aurora](https://github.com/rurumiru/wordpress-novel-themes)** ⭐ | Free GPL WordPress theme that turns a plain install into a light-novel platform: catalogue, full-screen reader with glossary and text-to-speech, EPUB/FB2 export, rankings, front-end author studio, on-site control panel, bulk import. No npm, no build step. RU/EN/PT-BR. | `PHP` `WordPress` `MySQL` |
-| **[Shiori](https://github.com/rurumiru/shiori)** | Reading platform for web novels — reader, ingest pipeline and translation studio. Design and prototyping phase; source drop in 2027. | `Postgres` |
-| **[Craftlane](https://github.com/rurumiru/Craftlane)** | Project-first freelance marketplace: scoped projects, contracts, milestones, secured payments, real-time messaging, reputation earned from delivered work. | `Postgres` |
-| **[ER.IIIBA](https://github.com/rurumiru/novel-site-platform)** | Full novel-publishing platform — author studio, chapter reader, forum, reviews, monetisation, moderation. Archived source of a site that ran in production. | `Laravel 12` `Filament` `Livewire` |
-| **[longhand-blog](https://github.com/rurumiru/longhand-blog)** | A writing blog *and* the dependency-free static site generator that builds it. Markdown in, static HTML out, published by GitHub Actions on every push. | `Node.js` `Zero deps` |
-| **[novel-reader-ui](https://github.com/rurumiru/novel-reader-ui)** | HTML design kit for serialised fiction: library, series page and a chapter reader with three themes and persisted type settings. | `HTML` `CSS` `JS` |
-
-### In progress, not yet public
-
-| Project | Scale | Stack |
-|---|---|---|
-| **Solomonster** — the platform in full: translation teams with revenue shares, a ledger for purchases, subscriptions, promo campaigns and payouts, a forum, events and achievements, moderation queues, support desk, GeoIP territory rules and an import pipeline. | 118 database models · 257 API endpoints · 141 pages | `Next.js 16` `React 19` `Prisma` `Postgres` |
-| **XI Community (Laravel)** — the same product with an editorial back office non-developers can run. | 52 models · 89 migrations · 26 Filament resources · 133 Blade views | `Laravel 12` `Filament 3` `Postgres` |
-| **Work-order registry** — an app replacing a shared Google Sheets workbook, with the roles and audit trail a spreadsheet never had. | Internal tool, in production use | `Postgres` |
-
----
-
-## How I build
-
-> **Ship the product, not a layer.** Schema, backend, UI, deploy and the operator's panel are one job.
->
-> **No build step where none is needed.** A WordPress theme should install by upload, not by `npm ci`.
->
-> **Let Postgres do Postgres things.** Queues, search and locks before another moving part.
->
-> **Supervise, don't retry.** If a process can fail, give it a parent that knows what to do about it.
->
-> **Money goes on a ledger.** Never on a balance column.
->
-> **Bilingual from commit one.** RU / EN / PT-BR, not a translation sprint later.
->
-> **The repo is the documentation.** Screenshots, plans, and a README that answers "what does it do".
-
----
-
-## Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rurumiru&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0B1020&title_color=A78BFA&icon_color=22D3EE&text_color=94A3B8" alt="GitHub stats">
-
-<br><br>
+## `05`  GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake-dark.svg">
@@ -198,18 +104,12 @@ Browse novels by genre, explore the rankings or jump straight into the latest ch
   <img alt="Contribution graph" src="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake.svg" width="100%">
 </picture>
 
-</div>
-
 ---
 
 <div align="center">
 
-### Get in touch
+**Working on a reading platform?**
 
-[![Telegram](https://img.shields.io/badge/Telegram-@licht__re-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1020)](https://t.me/licht_re)
-[![Website](https://img.shields.io/badge/xi.community-7C3AED?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=0B1020)](https://xi.community)
-[![GitHub](https://img.shields.io/badge/@rurumiru-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020)](https://github.com/rurumiru)
-
-<sub>Built for people who read for hours.</sub>
+**[Telegram · @licht_re](https://t.me/licht_re)** &nbsp; · &nbsp; **[xi.community](https://xi.community/)**
 
 </div>
