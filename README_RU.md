@@ -4,7 +4,8 @@
 
 <br>
 
-[![Демо](https://img.shields.io/badge/ДЕМО-xi.community-7C3AED?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=0B1020)](https://xi.community)
+[![Демо](https://img.shields.io/badge/ДЕМО-wp.xi.community-7C3AED?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=0B1020)](https://wp.xi.community/)
+[![Rurumi](https://img.shields.io/badge/RURUMI-rurumi.ru-FFCE46?style=for-the-badge&labelColor=0B1020)](https://rurumi.ru/)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-@licht__re-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1020)](https://t.me/licht_re)
 [![Репозитории](https://img.shields.io/badge/КОД-github.com/rurumiru-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020)](https://github.com/rurumiru?tab=repositories)
 
@@ -28,6 +29,22 @@
 - **TypeScript · Next.js** — когда нужны скорость, индексация и полноценный редактор.
 
 Всё выходит на двух-трёх языках (**RU / EN / PT-BR**), с документацией и скриншотами в репозитории.
+
+---
+
+## Демо-сайты
+
+### [XI Novels ↗](https://wp.xi.community/) · WordPress
+
+[![XI Novels · wp.xi.community](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/xi.svg)](https://wp.xi.community/)
+
+Выберите новеллу в рейтинге и откройте первую главу. [wp.xi.community ↗](https://wp.xi.community/) · [GitHub](https://github.com/rurumiru/wordpress-novel-themes)
+
+### [Rurumi ↗](https://rurumi.ru/) · ER.IIIBA.RU
+
+[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi.svg)](https://rurumi.ru/)
+
+Посмотрите, какие ранобэ ищет команда, или предложите своё. На снимке локальная версия лендинга. [rurumi.ru ↗](https://rurumi.ru/)
 
 ---
 

@@ -4,7 +4,8 @@
 
 <br>
 
-[![Demo](https://img.shields.io/badge/LIVE-xi.community-7C3AED?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=0B1020)](https://xi.community)
+[![Demo](https://img.shields.io/badge/LIVE-wp.xi.community-7C3AED?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=0B1020)](https://wp.xi.community/)
+[![Rurumi](https://img.shields.io/badge/RURUMI-rurumi.ru-FFCE46?style=for-the-badge&labelColor=0B1020)](https://rurumi.ru/)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-@licht__re-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1020)](https://t.me/licht_re)
 [![Repositories](https://img.shields.io/badge/CODE-github.com/rurumiru-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020)](https://github.com/rurumiru?tab=repositories)
 
@@ -28,6 +29,22 @@ The same product, built properly on three different stacks, because each one ear
 - **TypeScript · Next.js** — when it has to be fast, SEO-visible and carry a rich editor.
 
 Everything ships bilingual or trilingual (**RU / EN / PT-BR**), documented, with screenshots in the repo.
+
+---
+
+## Live demos
+
+### [XI Novels ↗](https://wp.xi.community/) · WordPress
+
+[![XI Novels · wp.xi.community](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/xi.svg)](https://wp.xi.community/)
+
+Pick a novel from the rankings and open the first chapter. [wp.xi.community ↗](https://wp.xi.community/) · [GitHub](https://github.com/rurumiru/wordpress-novel-themes)
+
+### [Rurumi ↗](https://rurumi.ru/) · ER.IIIBA.RU
+
+[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi.svg)](https://rurumi.ru/)
+
+See which light novels the team is looking for or suggest a title. The preview shows a local build. [rurumi.ru ↗](https://rurumi.ru/)
 
 ---
 
