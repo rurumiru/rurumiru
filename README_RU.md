@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/header.svg" alt="rurumiru — full-stack разработчик · PHP · TypeScript" width="100%">
+<img src="./assets/header.svg" alt="rurumiru — full-stack разработчик · PHP · TypeScript" width="100%">
 
 <br>
 
@@ -32,13 +32,13 @@
 
 ### [XI Novels ↗](https://wp.xi.community/) · WordPress
 
-[![XI Novels · wp.xi.community](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/xi.svg)](https://wp.xi.community/)
+[![XI Novels · wp.xi.community](./assets/xi.svg)](https://wp.xi.community/)
 
 Выберите новеллу в рейтинге и откройте первую главу. [wp.xi.community ↗](https://wp.xi.community/) · [GitHub](https://github.com/rurumiru/wordpress-novel-themes)
 
 ### [Rurumi ↗](https://rurumi.ru/) · [GitHub](https://github.com/rurumiru/novel-site-platform)
 
-[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi-live.svg)](https://rurumi.ru/)
+[![Rurumi · rurumi.ru](./assets/rurumi-live.svg)](https://rurumi.ru/)
 
 Выберите новеллу по жанру, загляните в рейтинг или откройте свежую главу. [rurumi.ru ↗](https://rurumi.ru/)
 

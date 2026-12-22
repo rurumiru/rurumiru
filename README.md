@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/header.svg" alt="rurumiru — full-stack engineer · PHP · TypeScript" width="100%">
+<img src="./assets/header.svg" alt="rurumiru — full-stack engineer · PHP · TypeScript" width="100%">
 
 <br>
 
@@ -32,13 +32,13 @@ Everything ships bilingual or trilingual (**RU / EN / PT-BR**), documented, with
 
 ### [XI Novels ↗](https://wp.xi.community/) · WordPress
 
-[![XI Novels · wp.xi.community](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/xi.svg)](https://wp.xi.community/)
+[![XI Novels · wp.xi.community](./assets/xi.svg)](https://wp.xi.community/)
 
 Pick a novel from the rankings and open the first chapter. [wp.xi.community ↗](https://wp.xi.community/) · [GitHub](https://github.com/rurumiru/wordpress-novel-themes)
 
 ### [Rurumi ↗](https://rurumi.ru/) · [GitHub](https://github.com/rurumiru/novel-site-platform)
 
-[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi-live.svg)](https://rurumi.ru/)
+[![Rurumi · rurumi.ru](./assets/rurumi-live.svg)](https://rurumi.ru/)
 
 Browse novels by genre, explore the rankings or jump straight into the latest chapter. [rurumi.ru ↗](https://rurumi.ru/)
 
