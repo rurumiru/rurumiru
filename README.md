@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/header.svg" alt="rurumiru — full-stack engineer · BEAM · PHP · TypeScript" width="100%">
+<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/header.svg" alt="rurumiru — full-stack engineer · PHP · TypeScript" width="100%">
 
 <br>
 
@@ -20,10 +20,6 @@
 I build **reading and publishing platforms** — and everything they stand on: the schema, the
 backend, the reader UI, the deploy pipeline, and the panel the operator actually logs into.
 
-The same product, built properly on three different stacks, because each one earns its place:
-
-- **Elixir · Erlang/OTP · Phoenix LiveView** — when the product is *live*: streaming logs, real-time
-  metrics, presence, long-running supervised work.
 - **PHP · Laravel · WordPress** — when it has to land on someone else's hosting today, with an
   admin panel and an editorial workflow that non-developers can run.
 - **TypeScript · Next.js** — when it has to be fast, SEO-visible and carry a rich editor.
@@ -40,30 +36,17 @@ Everything ships bilingual or trilingual (**RU / EN / PT-BR**), documented, with
 
 Pick a novel from the rankings and open the first chapter. [wp.xi.community ↗](https://wp.xi.community/) · [GitHub](https://github.com/rurumiru/wordpress-novel-themes)
 
-### [Rurumi ↗](https://rurumi.ru/) · ER.IIIBA.RU
+### [Rurumi ↗](https://rurumi.ru/) · [GitHub](https://github.com/rurumiru/novel-site-platform)
 
-[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi.svg)](https://rurumi.ru/)
+[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi-live.svg)](https://rurumi.ru/)
 
-See which light novels the team is looking for or suggest a title. The preview shows a local build. [rurumi.ru ↗](https://rurumi.ru/)
+Browse novels by genre, explore the rankings or jump straight into the latest chapter. [rurumi.ru ↗](https://rurumi.ru/)
 
 ---
 
 ## Stack
 
 <table>
-<tr>
-<td><b>&nbsp;BEAM&nbsp;</b></td>
-<td>
-<img src="https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white" alt="Elixir">
-<img src="https://img.shields.io/badge/Erlang%2FOTP-A90533?style=flat-square&logo=erlang&logoColor=white" alt="Erlang/OTP">
-<img src="https://img.shields.io/badge/Phoenix_1.8-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white" alt="Phoenix">
-<img src="https://img.shields.io/badge/LiveView-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white" alt="LiveView">
-<img src="https://img.shields.io/badge/Ecto-4B275F?style=flat-square" alt="Ecto">
-<img src="https://img.shields.io/badge/Oban-1E293B?style=flat-square" alt="Oban">
-<img src="https://img.shields.io/badge/Bandit-1E293B?style=flat-square" alt="Bandit">
-<img src="https://img.shields.io/badge/Telemetry-1E293B?style=flat-square" alt="Telemetry">
-</td>
-</tr>
 <tr>
 <td><b>&nbsp;PHP&nbsp;</b></td>
 <td>
@@ -97,7 +80,6 @@ See which light novels the team is looking for or suggest a title. The preview s
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
 <img src="https://img.shields.io/badge/Eloquent-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Eloquent">
-<img src="https://img.shields.io/badge/ETS-A90533?style=flat-square&logo=erlang&logoColor=white" alt="ETS">
 </td>
 </tr>
 <tr>
@@ -119,23 +101,6 @@ See which light novels the team is looking for or suggest a title. The preview s
 ## Under the hood
 
 <details open>
-<summary><b>&nbsp;Erlang/OTP &amp; Phoenix</b> — what I actually use it for</summary>
-
-<br>
-
-- Supervision trees instead of retry loops: let the process crash, let its parent restore the invariant.
-- `GenServer`, `DynamicSupervisor`, `Task.Supervisor`, `Registry` for per-server and per-job state.
-- **ETS** as a working tool, not a curiosity — ring buffers for live metrics, rate limiting, hot caches.
-- **LiveView** for everything that streams: `journalctl` tail, deploy logs, CPU/RAM charts, presence.
-- **Oban** for background work — queues, retries, uniqueness, cron — backed by Postgres, no Redis.
-- OTP introspection in production: schedulers, memory by type, process/port/atom counts, the
-  supervision tree itself, `:rpc` into a remote console on a live node.
-- Clustering with `dns_cluster`, telemetry pipelines, `Bandit` as the HTTP server.
-- Shipped as **OTP releases** under `systemd`, with health checks and automatic rollback.
-
-</details>
-
-<details>
 <summary><b>&nbsp;Laravel &amp; WordPress</b></summary>
 
 <br>
@@ -174,7 +139,7 @@ See which light novels the team is looking for or suggest a title. The preview s
 - **MySQL / MariaDB** wherever WordPress lives — including the query plans behind large catalogues.
 - **SQLite** for single-node and demo installs; **Redis** for cache and sessions when it pays for itself.
 - Schemas at real scale: 118 Prisma models on one platform, 89 migrations and 52 Eloquent models on another.
-- Three ORMs, one habit — read the generated SQL. Ecto, Eloquent and Prisma each hide a different N+1.
+- I review the SQL generated by Eloquent and Prisma.
 
 </details>
 
@@ -184,10 +149,9 @@ See which light novels the team is looking for or suggest a title. The preview s
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[BEAM Control Panel](https://github.com/rurumiru/BEAM-Control-Panel)** | Self-hosted control panel for Linux servers with first-class BEAM support: an SSH-reachable fleet, live metrics, an 11-step deploy pipeline with automatic rollback, OTP introspection, clean-Ubuntu provisioning, TOTP + RBAC + full audit trail. | `Elixir` `LiveView` `Postgres` `ETS` |
 | **[XI Novels / XI Aurora](https://github.com/rurumiru/wordpress-novel-themes)** ⭐ | Free GPL WordPress theme that turns a plain install into a light-novel platform: catalogue, full-screen reader with glossary and text-to-speech, EPUB/FB2 export, rankings, front-end author studio, on-site control panel, bulk import. No npm, no build step. RU/EN/PT-BR. | `PHP` `WordPress` `MySQL` |
-| **[Shiori](https://github.com/rurumiru/shiori)** | Reading platform for web novels built on the BEAM — reader, ingest pipeline and translation studio. Design and prototyping phase; source drop in 2027. | `Elixir` `Phoenix` `Postgres` |
-| **[Craftlane](https://github.com/rurumiru/Craftlane)** | Project-first freelance marketplace: scoped projects, contracts, milestones, secured payments, real-time messaging, reputation earned from delivered work. | `Elixir` `LiveView` `Postgres` |
+| **[Shiori](https://github.com/rurumiru/shiori)** | Reading platform for web novels — reader, ingest pipeline and translation studio. Design and prototyping phase; source drop in 2027. | `Postgres` |
+| **[Craftlane](https://github.com/rurumiru/Craftlane)** | Project-first freelance marketplace: scoped projects, contracts, milestones, secured payments, real-time messaging, reputation earned from delivered work. | `Postgres` |
 | **[ER.IIIBA](https://github.com/rurumiru/novel-site-platform)** | Full novel-publishing platform — author studio, chapter reader, forum, reviews, monetisation, moderation. Archived source of a site that ran in production. | `Laravel 12` `Filament` `Livewire` |
 | **[longhand-blog](https://github.com/rurumiru/longhand-blog)** | A writing blog *and* the dependency-free static site generator that builds it. Markdown in, static HTML out, published by GitHub Actions on every push. | `Node.js` `Zero deps` |
 | **[novel-reader-ui](https://github.com/rurumiru/novel-reader-ui)** | HTML design kit for serialised fiction: library, series page and a chapter reader with three themes and persisted type settings. | `HTML` `CSS` `JS` |
@@ -198,8 +162,7 @@ See which light novels the team is looking for or suggest a title. The preview s
 |---|---|---|
 | **Solomonster** — the platform in full: translation teams with revenue shares, a ledger for purchases, subscriptions, promo campaigns and payouts, a forum, events and achievements, moderation queues, support desk, GeoIP territory rules and an import pipeline. | 118 database models · 257 API endpoints · 141 pages | `Next.js 16` `React 19` `Prisma` `Postgres` |
 | **XI Community (Laravel)** — the same product with an editorial back office non-developers can run. | 52 models · 89 migrations · 26 Filament resources · 133 Blade views | `Laravel 12` `Filament 3` `Postgres` |
-| **baxi.community** — the BEAM rewrite: LiveView front to back, Oban jobs, Floki-based importers, magic-link auth, ETS rate limiting. | Phoenix 1.8 · LiveView 1.2 | `Elixir` `Phoenix` `Postgres` |
-| **Work-order registry** — a Phoenix LiveView app replacing a shared Google Sheets workbook, with the roles and audit trail a spreadsheet never had. | Internal tool, in production use | `Elixir` `LiveView` `Postgres` |
+| **Work-order registry** — an app replacing a shared Google Sheets workbook, with the roles and audit trail a spreadsheet never had. | Internal tool, in production use | `Postgres` |
 
 ---
 
@@ -226,7 +189,6 @@ See which light novels the team is looking for or suggest a title. The preview s
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=rurumiru&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0B1020&title_color=A78BFA&icon_color=22D3EE&text_color=94A3B8" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rurumiru&layout=compact&hide_border=true&langs_count=8&hide=blade,batchfile&bg_color=0B1020&title_color=A78BFA&text_color=94A3B8" alt="Top languages">
 
 <br><br>
 

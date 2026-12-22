@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/header.svg" alt="rurumiru — full-stack разработчик · BEAM · PHP · TypeScript" width="100%">
+<img src="https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/header.svg" alt="rurumiru — full-stack разработчик · PHP · TypeScript" width="100%">
 
 <br>
 
@@ -20,10 +20,6 @@
 Делаю **платформы для чтения и публикации** — и всё, на чём они стоят: схему базы, бэкенд,
 интерфейс читалки, деплой и ту самую панель, в которую заходит оператор.
 
-Один и тот же продукт, честно собранный на трёх стеках — каждый берётся не по привычке, а по делу:
-
-- **Elixir · Erlang/OTP · Phoenix LiveView** — когда продукт *живой*: стриминг логов, метрики в
-  реальном времени, presence, долгие задачи под супервизором.
 - **PHP · Laravel · WordPress** — когда развернуть надо сегодня и на чужом хостинге, с админкой и
   редакционным процессом, которым управляют не программисты.
 - **TypeScript · Next.js** — когда нужны скорость, индексация и полноценный редактор.
@@ -40,30 +36,17 @@
 
 Выберите новеллу в рейтинге и откройте первую главу. [wp.xi.community ↗](https://wp.xi.community/) · [GitHub](https://github.com/rurumiru/wordpress-novel-themes)
 
-### [Rurumi ↗](https://rurumi.ru/) · ER.IIIBA.RU
+### [Rurumi ↗](https://rurumi.ru/) · [GitHub](https://github.com/rurumiru/novel-site-platform)
 
-[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi.svg)](https://rurumi.ru/)
+[![Rurumi · rurumi.ru](https://raw.githubusercontent.com/rurumiru/rurumiru/main/assets/rurumi-live.svg)](https://rurumi.ru/)
 
-Посмотрите, какие ранобэ ищет команда, или предложите своё. На снимке локальная версия лендинга. [rurumi.ru ↗](https://rurumi.ru/)
+Выберите новеллу по жанру, загляните в рейтинг или откройте свежую главу. [rurumi.ru ↗](https://rurumi.ru/)
 
 ---
 
 ## Стек
 
 <table>
-<tr>
-<td><b>&nbsp;BEAM&nbsp;</b></td>
-<td>
-<img src="https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white" alt="Elixir">
-<img src="https://img.shields.io/badge/Erlang%2FOTP-A90533?style=flat-square&logo=erlang&logoColor=white" alt="Erlang/OTP">
-<img src="https://img.shields.io/badge/Phoenix_1.8-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white" alt="Phoenix">
-<img src="https://img.shields.io/badge/LiveView-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white" alt="LiveView">
-<img src="https://img.shields.io/badge/Ecto-4B275F?style=flat-square" alt="Ecto">
-<img src="https://img.shields.io/badge/Oban-1E293B?style=flat-square" alt="Oban">
-<img src="https://img.shields.io/badge/Bandit-1E293B?style=flat-square" alt="Bandit">
-<img src="https://img.shields.io/badge/Telemetry-1E293B?style=flat-square" alt="Telemetry">
-</td>
-</tr>
 <tr>
 <td><b>&nbsp;PHP&nbsp;</b></td>
 <td>
@@ -97,7 +80,6 @@
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
 <img src="https://img.shields.io/badge/Eloquent-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Eloquent">
-<img src="https://img.shields.io/badge/ETS-A90533?style=flat-square&logo=erlang&logoColor=white" alt="ETS">
 </td>
 </tr>
 <tr>
@@ -119,23 +101,6 @@
 ## Что под капотом
 
 <details open>
-<summary><b>&nbsp;Erlang/OTP и Phoenix</b> — зачем он мне на самом деле</summary>
-
-<br>
-
-- Дерево супервизоров вместо циклов ретраев: пусть процесс падает, а родитель восстанавливает инвариант.
-- `GenServer`, `DynamicSupervisor`, `Task.Supervisor`, `Registry` — состояние на сервер и на задачу.
-- **ETS** как рабочий инструмент, а не диковинка: кольцевые буферы метрик, rate limiting, горячие кеши.
-- **LiveView** на всём, что течёт потоком: хвост `journalctl`, логи деплоя, графики CPU/RAM, presence.
-- **Oban** для фоновых задач — очереди, ретраи, уникальность, cron — поверх Postgres, без Redis.
-- Интроспекция OTP прямо в проде: планировщики, память по типам, процессы, порты, атомы, само дерево
-  супервизоров, `:rpc` в удалённую консоль живой ноды.
-- Кластер через `dns_cluster`, телеметрия, `Bandit` как HTTP-сервер.
-- Выкатка **релизами OTP** под `systemd`, с health-check и автоматическим откатом.
-
-</details>
-
-<details>
 <summary><b>&nbsp;Laravel и WordPress</b></summary>
 
 <br>
@@ -174,7 +139,7 @@
 - **MySQL / MariaDB** везде, где живёт WordPress — включая планы запросов на больших каталогах.
 - **SQLite** для одиночных и демо-установок; **Redis** под кеш и сессии, когда он себя окупает.
 - Схемы реального размера: 118 моделей Prisma на одной платформе, 89 миграций и 52 модели Eloquent на другой.
-- Три ORM, одна привычка — читать сгенерированный SQL. Ecto, Eloquent и Prisma прячут разные N+1.
+- Проверяю SQL, который генерируют Eloquent и Prisma.
 
 </details>
 
@@ -184,10 +149,9 @@
 
 | Проект | Что это | Стек |
 |---|---|---|
-| **[BEAM Control Panel](https://github.com/rurumiru/BEAM-Control-Panel)** | Self-hosted панель управления Linux-серверами с родной поддержкой BEAM: парк серверов по SSH, живые метрики, деплой в 11 шагов с автоматическим откатом, интроспекция OTP, разворачивание чистой Ubuntu, TOTP + RBAC + полный аудит. | `Elixir` `LiveView` `Postgres` `ETS` |
 | **[XI Novels / XI Aurora](https://github.com/rurumiru/wordpress-novel-themes)** ⭐ | Бесплатная GPL-тема WordPress, превращающая обычную установку в платформу для ранобэ: каталог, полноэкранная читалка с глоссарием и озвучкой, экспорт EPUB/FB2, рейтинги, авторский кабинет на фронте, панель управления на сайте, массовый импорт. Без npm и сборки. RU/EN/PT-BR. | `PHP` `WordPress` `MySQL` |
-| **[Shiori](https://github.com/rurumiru/shiori)** | Платформа чтения веб-новелл на BEAM — читалка, конвейер импорта и студия перевода. Стадия проектирования и прототипа, исходники выкладываются в 2027. | `Elixir` `Phoenix` `Postgres` |
-| **[Craftlane](https://github.com/rurumiru/Craftlane)** | Фриланс-площадка «от проекта, а не от профиля»: чёткое ТЗ, контракты, вехи, защищённые платежи, чат в реальном времени, репутация за сделанную работу. | `Elixir` `LiveView` `Postgres` |
+| **[Shiori](https://github.com/rurumiru/shiori)** | Платформа чтения веб-новелл — читалка, конвейер импорта и студия перевода. Стадия проектирования и прототипа, исходники выкладываются в 2027. | `Postgres` |
+| **[Craftlane](https://github.com/rurumiru/Craftlane)** | Фриланс-площадка «от проекта, а не от профиля»: чёткое ТЗ, контракты, вехи, защищённые платежи, чат в реальном времени, репутация за сделанную работу. | `Postgres` |
 | **[ER.IIIBA](https://github.com/rurumiru/novel-site-platform)** | Полноценная платформа публикации новелл: авторский кабинет, чтение по главам, форум, обзоры, монетизация, модерация. Архивные исходники сайта, работавшего в проде. | `Laravel 12` `Filament` `Livewire` |
 | **[longhand-blog](https://github.com/rurumiru/longhand-blog)** | Блог о письме — и генератор статики без единой зависимости, который его собирает. Markdown на входе, HTML на выходе, публикация через GitHub Actions на каждый push. | `Node.js` `Без зависимостей` |
 | **[novel-reader-ui](https://github.com/rurumiru/novel-reader-ui)** | HTML-дизайн-кит для сериальной прозы: библиотека, страница цикла и читалка с тремя темами и сохранением настроек шрифта. | `HTML` `CSS` `JS` |
@@ -198,8 +162,7 @@
 |---|---|---|
 | **Solomonster** — платформа целиком: команды переводчиков с долями от дохода, реестр операций для покупок, подписок, промо-кампаний и выплат, форум, события и достижения, очереди модерации, служба поддержки, гео-правила и конвейер импорта. | 118 моделей БД · 257 API-эндпоинтов · 141 страница | `Next.js 16` `React 19` `Prisma` `Postgres` |
 | **XI Community (Laravel)** — тот же продукт с редакционным бэк-офисом, которым управляют не программисты. | 52 модели · 89 миграций · 26 ресурсов Filament · 133 Blade-шаблона | `Laravel 12` `Filament 3` `Postgres` |
-| **baxi.community** — переписывание на BEAM: LiveView от и до, задачи в Oban, импортёры на Floki, вход по магической ссылке, rate limiting на ETS. | Phoenix 1.8 · LiveView 1.2 | `Elixir` `Phoenix` `Postgres` |
-| **Реестр наряд-заданий** — приложение на Phoenix LiveView вместо общей книги Google Sheets, с ролями и аудитом, которых у таблицы не было никогда. | Внутренний инструмент, в эксплуатации | `Elixir` `LiveView` `Postgres` |
+| **Реестр наряд-заданий** — приложение вместо общей книги Google Sheets, с ролями и аудитом, которых у таблицы не было никогда. | Внутренний инструмент, в эксплуатации | `Postgres` |
 
 ---
 
@@ -226,7 +189,6 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=rurumiru&show_icons=true&hide_border=true&include_all_commits=true&locale=ru&bg_color=0B1020&title_color=A78BFA&icon_color=22D3EE&text_color=94A3B8" alt="Статистика GitHub">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rurumiru&layout=compact&hide_border=true&langs_count=8&hide=blade,batchfile&locale=ru&bg_color=0B1020&title_color=A78BFA&text_color=94A3B8" alt="Языки">
 
 <br><br>
 
