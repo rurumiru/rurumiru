@@ -1,18 +1,10 @@
-![rurumiru · Reading and publishing platforms](./assets/night.svg)
+![rurumiru · Reading and publishing platforms](./assets/pulse/city.svg)
 
-<div align="center">
+<p align="center"><a href="https://github.com/rurumiru/rurumiru/blob/main/README_RU.md"><img width="32%" src="./assets/pulse/ru.svg" alt="Русский"></a> <a href="https://github.com/rurumiru?tab=repositories"><img width="32%" src="./assets/pulse/repos.svg" alt="Projects"></a> <a href="https://t.me/licht_re"><img width="32%" src="./assets/pulse/telegram.svg" alt="Telegram"></a></p>
 
-**[Русский](https://github.com/rurumiru/rurumiru/blob/main/README_RU.md)**　·　**[JoXI](https://jo.xi.community/)**　·　**[XI Novels](https://xi.community/)**　·　**[Rurumi](https://github.com/rurumiru/novel-site-platform)**　·　**[Telegram](https://t.me/licht_re)**
+I build **web novel platforms**. I design the editor a translator uses at midnight and the reader someone opens on their phone on the way to work.
 
-</div>
-
-I build libraries for serial fiction. I work on both sides of a chapter, from the tools a translation team uses to publish it to the type, spacing and bookmarks a reader uses on a phone.
-
-## 01　[JoXI ↗](https://jo.xi.community/)　·　Joomla 6
-
-**PHP · PostgreSQL · TinyMCE**　A translator can restore a previous version of a draft, check the formatted text and publish the next chapter. A reader can adjust the page, save a series and pick it up on another device.
-
-[![JoXI on desktop and mobile](./assets/joxi.jpg)](https://jo.xi.community/)
+[![JoXI · JOOMLA 6](./assets/pulse/work0.svg)](https://jo.xi.community/)
 
 <div align="center">
 
@@ -23,6 +15,8 @@ I build libraries for serial fiction. I work on both sides of a chapter, from th
 <details>
 <summary><b>Inside JoXI · writing and reading</b></summary>
 
+**PHP · PostgreSQL · TinyMCE**　A translator can restore a previous version of a draft, check the formatted text and publish the next chapter. A reader can adjust the page, save a series and pick it up on another device.
+
 | Chapter editor | Reader settings |
 | --- | --- |
 | [![TinyMCE](./assets/jo-editor.jpg)](https://github.com/rurumiru/joomla-modern-novel-platform) | [![Aa](./assets/jo-reader.jpg)](https://jo.xi.community/index.php?s=read&b=2&c=1) |
@@ -31,11 +25,7 @@ The demo includes 12 books and 56 chapters in Russian. The editor keeps ten prev
 
 </details>
 
-## 02　[XI Novels ↗](https://xi.community/)　·　WordPress
-
-**XIN-V2 · PHP · RU / EN / PT-BR**　A theme and plugins for editorial teams. Authors publish from the front end, contributors send drafts for review, and editors spot missing material before a book goes live.
-
-[![XI Novels on desktop and mobile](./assets/wp-studio.jpg)](https://github.com/rurumiru/wordpress-novel-themes)
+[![XI Novels · WORDPRESS](./assets/pulse/work1.svg)](https://xi.community/)
 
 <div align="center">
 
@@ -46,17 +36,15 @@ The demo includes 12 books and 56 chapters in Russian. The editor keeps ten prev
 <details>
 <summary><b>WordPress · themes, plugins and migration</b></summary>
 
+**XIN-V2 · PHP · RU / EN / PT-BR**　A theme and plugins for editorial teams. Authors publish from the front end, contributors send drafts for review, and editors spot missing material before a book goes live.
+
 The 3.1 beta in the source tree includes **XI Editorial** for publication checks and **XI Shelves** for custom reading lists. The ZIP release has its own version.
 
 [Setup](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/install.md) · [Import](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/import.md) · [Plugins](https://github.com/rurumiru/wordpress-novel-themes/tree/main/plugins) · [Updates](https://xi.community/updates/) · [Rankings](https://xi.community/ranking/)
 
 </details>
 
-## 03　[Rurumi ↗](https://github.com/rurumiru/novel-site-platform)　·　Laravel
-
-**Livewire · Filament · PostgreSQL**　A library with collaborative publishing and an administration panel. The screenshot shows the development preview. The repository explains which features are in the public branch.
-
-[![Rurumi](./assets/rurumi-preview.jpg)](https://github.com/rurumiru/novel-site-platform)
+[![Rurumi · LARAVEL](./assets/pulse/work2.svg)](https://github.com/rurumiru/novel-site-platform)
 
 <div align="center">
 
@@ -64,7 +52,14 @@ The 3.1 beta in the source tree includes **XI Editorial** for publication checks
 
 </div>
 
-## 04　More projects
+<details>
+<summary><b>About this preview</b></summary>
+
+**Livewire · Filament · PostgreSQL**　A library with collaborative publishing and an administration panel. The screenshot shows the development preview. The repository explains which features are in the public branch.
+
+</details>
+
+## More projects
 
 | Project | What you can do with it |
 |:--|:--|
@@ -78,7 +73,10 @@ The 3.1 beta in the source tree includes **XI Editorial** for publication checks
 
 [All repositories →](https://github.com/rurumiru?tab=repositories)
 
-## 05　How I build
+![Development tools](./assets/pulse/stack.svg)
+
+<details>
+<summary><b>How I build</b></summary>
 
 | Layer | Tools and responsibilities |
 | --- | --- |
@@ -87,7 +85,7 @@ The 3.1 beta in the source tree includes **XI Editorial** for publication checks
 | Data | PostgreSQL, MySQL, SQLite and Redis. Reading history, chapter access and queues. |
 | Operations | Linux, Nginx, PHP-FPM, Docker and GitHub Actions. Packaging, migrations and browser checks. |
 
-## 06　GitHub activity
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake-dark.svg">

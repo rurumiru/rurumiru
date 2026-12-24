@@ -1,18 +1,10 @@
-![rurumiru · Платформы для чтения и публикации](./assets/night-ru.svg)
+![rurumiru · Платформы для чтения и публикации](./assets/pulse/city-ru.svg)
 
-<div align="center">
+<p align="center"><a href="https://github.com/rurumiru/rurumiru/blob/main/README.md"><img width="32%" src="./assets/pulse/en.svg" alt="English"></a> <a href="https://github.com/rurumiru?tab=repositories"><img width="32%" src="./assets/pulse/projects.svg" alt="Проекты"></a> <a href="https://t.me/licht_re"><img width="32%" src="./assets/pulse/telegram.svg" alt="Telegram"></a></p>
 
-**[English](https://github.com/rurumiru/rurumiru/blob/main/README.md)**　·　**[JoXI](https://jo.xi.community/)**　·　**[XI Novels](https://xi.community/)**　·　**[Rurumi](https://github.com/rurumiru/novel-site-platform)**　·　**[Telegram](https://t.me/licht_re)**
+Разрабатываю **платформы для новелл**. Проектирую и редактор, в котором переводчик заканчивает главу за полночь, и читалку, которую утром открывают по дороге на работу.
 
-</div>
-
-Делаю библиотеки для тех, кто читает и переводит новеллы. На стороне редакции я проектирую совместную работу над главами, права доступа и публикацию. На стороне читателя — поиск по каталогу, типографику и синхронизацию закладок.
-
-## 01　[JoXI ↗](https://jo.xi.community/)　·　Joomla 6
-
-**PHP · PostgreSQL · TinyMCE**　Переводчик может открыть прошлую версию текста, проверить вёрстку и выпустить следующую главу. Читатель подбирает оформление страницы, сохраняет книгу и продолжает чтение с другого устройства.
-
-[![JoXI на компьютере и телефоне](./assets/joxi.jpg)](https://jo.xi.community/)
+[![JoXI · JOOMLA 6](./assets/pulse/work0-ru.svg)](https://jo.xi.community/)
 
 <div align="center">
 
@@ -23,6 +15,8 @@
 <details>
 <summary><b>Внутри JoXI · редактор и читалка</b></summary>
 
+**PHP · PostgreSQL · TinyMCE**　Переводчик может открыть прошлую версию текста, проверить вёрстку и выпустить следующую главу. Читатель подбирает оформление страницы, сохраняет книгу и продолжает чтение с другого устройства.
+
 | Редактор главы | Настройки чтения |
 | --- | --- |
 | [![TinyMCE](./assets/jo-editor.jpg)](https://github.com/rurumiru/joomla-modern-novel-platform) | [![Aa](./assets/jo-reader.jpg)](https://jo.xi.community/index.php?s=read&b=2&c=1) |
@@ -31,11 +25,7 @@
 
 </details>
 
-## 02　[XI Novels ↗](https://xi.community/)　·　WordPress
-
-**XIN-V2 · PHP · RU / EN / PT-BR**　Тема и плагины для редакций. Авторы публикуют главы прямо на сайте, участники отправляют черновики на проверку, редакторы видят, чего не хватает книге перед выпуском.
-
-[![XI Novels на компьютере и телефоне](./assets/wp-studio.jpg)](https://github.com/rurumiru/wordpress-novel-themes)
+[![XI Novels · WORDPRESS](./assets/pulse/work1-ru.svg)](https://xi.community/)
 
 <div align="center">
 
@@ -46,17 +36,15 @@
 <details>
 <summary><b>WordPress · тема, плагины и перенос книг</b></summary>
 
+**XIN-V2 · PHP · RU / EN / PT-BR**　Тема и плагины для редакций. Авторы публикуют главы прямо на сайте, участники отправляют черновики на проверку, редакторы видят, чего не хватает книге перед выпуском.
+
 В исходниках ветки 3.1 beta есть **XI Editorial** для проверки публикаций и **XI Shelves** для собственных полок. Готовый ZIP в Releases версионируется отдельно.
 
 [Установка](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/install.ru.md) · [Импорт](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/import.ru.md) · [Плагины](https://github.com/rurumiru/wordpress-novel-themes/tree/main/plugins) · [Обновления](https://xi.community/updates/) · [Рейтинг](https://xi.community/ranking/)
 
 </details>
 
-## 03　[Rurumi ↗](https://github.com/rurumiru/novel-site-platform)　·　Laravel
-
-**Livewire · Filament · PostgreSQL**　Библиотека с совместной работой над публикациями и панелью управления. На снимке показана версия для разработки. В репозитории отмечено, чем она отличается от публичной ветки.
-
-[![Rurumi](./assets/rurumi-preview.jpg)](https://github.com/rurumiru/novel-site-platform)
+[![Rurumi · LARAVEL](./assets/pulse/work2-ru.svg)](https://github.com/rurumiru/novel-site-platform)
 
 <div align="center">
 
@@ -64,7 +52,14 @@
 
 </div>
 
-## 04　Другие проекты
+<details>
+<summary><b>О версии на скриншоте</b></summary>
+
+**Livewire · Filament · PostgreSQL**　Библиотека с совместной работой над публикациями и панелью управления. На снимке показана версия для разработки. В репозитории отмечено, чем она отличается от публичной ветки.
+
+</details>
+
+## Другие проекты
 
 | Проект | Что можно сделать |
 |:--|:--|
@@ -78,7 +73,10 @@
 
 [Все репозитории →](https://github.com/rurumiru?tab=repositories)
 
-## 05　С чем работаю
+![Технологии](./assets/pulse/stack.svg)
+
+<details>
+<summary><b>С чем работаю</b></summary>
 
 | Задача | Инструменты и детали |
 | --- | --- |
@@ -87,7 +85,7 @@
 | Данные | PostgreSQL, MySQL, SQLite и Redis. История чтения, доступ к главам и очереди. |
 | Эксплуатация | Linux, Nginx, PHP-FPM, Docker и GitHub Actions. Сборка, миграции и браузерные проверки. |
 
-## 06　Активность на GitHub
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake-dark.svg">

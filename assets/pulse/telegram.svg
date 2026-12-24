@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380" height="84" viewBox="0 0 380 84">
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Courier New',monospace;font-weight:bold}.beat{animation:beat 3s ease-in-out infinite alternate}@keyframes beat{from{opacity:.18}to{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="crop"><rect width="100%" height="100%" rx="18"/></clipPath><g clip-path="url(#crop)"><rect width="380" height="84" fill="#10192e"/><g transform="translate(24 25)" fill="#75f5ff"><path d="M1 16L36 2L30 32L18 23L13 28L14 20L30 7L10 18Z"/></g>
+<text x="83" y="54" font-size="34" fill="#f3f7ff" font-weight="bold">Telegram</text><path d="M1 22L22 1M3 1H22V20" transform="translate(329 31)" stroke="#75f5ff" stroke-width="3.6" fill="none"/>
+<path d="M20 82H360" stroke="#75f5ff" stroke-width="2" opacity=".55"/></g></svg>
