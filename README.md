@@ -2,101 +2,92 @@
 
 <div align="center">
 
-**[Русский](./README_RU.md)** &nbsp; · &nbsp; **[Rurumi](https://rurumi.ru/)** &nbsp; · &nbsp; **[XI Novels](https://wp.xi.community/)** &nbsp; · &nbsp; **[Telegram](https://t.me/licht_re)**
+**[Русский](https://github.com/rurumiru/rurumiru/blob/main/README_RU.md)**　·　**[JoXI](https://jo.xi.community/)**　·　**[XI Novels](https://xi.community/)**　·　**[Rurumi](https://github.com/rurumiru/novel-site-platform)**　·　**[Telegram](https://t.me/licht_re)**
 
 </div>
 
-I build tools for the people on both sides of a chapter. Readers can find a series and pick up where they left off. Authors and translation teams can edit drafts, schedule chapters and run their own libraries.
+I build libraries for serial fiction. I work on both sides of a chapter, from the tools a translation team uses to publish it to the type, spacing and bookmarks a reader uses on a phone.
 
-## `01`  [Rurumi ↗](https://rurumi.ru/)
+## 01　[JoXI ↗](https://jo.xi.community/)　·　Joomla 6
 
-**Laravel · Livewire** &nbsp; · &nbsp; Start with a genre, check the rankings or open a chapter straight from the updates feed.
+**PHP · PostgreSQL · TinyMCE**　A translator can restore a previous version of a draft, check the formatted text and publish the next chapter. A reader can adjust the page, save a series and pick it up on another device.
 
-[![Rurumi homepage on desktop and mobile](./assets/rurumi-live.jpg)](https://rurumi.ru/)
+[![JoXI on desktop and mobile](./assets/joxi.jpg)](https://jo.xi.community/)
 
 <div align="center">
 
-**[rurumi.ru ↗](https://rurumi.ru/)** &nbsp; · &nbsp; **[Source](https://github.com/rurumiru/novel-site-platform)** &nbsp; · &nbsp; **[Catalog](https://rurumi.ru/novels)** &nbsp; · &nbsp; **[Rankings](https://rurumi.ru/rankings)**
+**[Catalog](https://jo.xi.community/index.php?s=catalog)**　·　**[Try the reader](https://jo.xi.community/index.php?s=read&b=2&c=1)**　·　**[Source](https://github.com/rurumiru/joomla-modern-novel-platform)**　·　**[Install guide](https://github.com/rurumiru/joomla-modern-novel-platform/blob/main/docs/INSTALL.md)**　·　**[Download ZIP](https://github.com/rurumiru/joomla-modern-novel-platform/releases/latest)**
 
 </div>
 
-## `02`  [XI Novels ↗](https://wp.xi.community/)
+<details>
+<summary><b>Inside JoXI · writing and reading</b></summary>
 
-**WordPress · PHP** &nbsp; · &nbsp; A WordPress theme for serial fiction. Try the chapter reader with its built-in glossary, text-to-speech and EPUB export.
+| Chapter editor | Reader settings |
+| --- | --- |
+| [![TinyMCE](./assets/jo-editor.jpg)](https://github.com/rurumiru/joomla-modern-novel-platform) | [![Aa](./assets/jo-reader.jpg)](https://jo.xi.community/index.php?s=read&b=2&c=1) |
 
-[![XI Novels homepage on desktop and mobile](./assets/xi.jpg)](https://wp.xi.community/)
+The demo includes 12 books and 56 chapters in Russian. The editor keeps ten previous text versions on the server and a recovery copy in the current browser.
+
+</details>
+
+## 02　[XI Novels ↗](https://xi.community/)　·　WordPress
+
+**XIN-V2 · PHP · RU / EN / PT-BR**　A theme and plugins for editorial teams. Authors publish from the front end, contributors send drafts for review, and editors spot missing material before a book goes live.
+
+[![XI Novels on desktop and mobile](./assets/wp-studio.jpg)](https://github.com/rurumiru/wordpress-novel-themes)
 
 <div align="center">
 
-**[wp.xi.community ↗](https://wp.xi.community/)** &nbsp; · &nbsp; **[Source](https://github.com/rurumiru/wordpress-novel-themes)** &nbsp; · &nbsp; **[Releases](https://github.com/rurumiru/wordpress-novel-themes/releases)**
+**[Live library](https://xi.community/novels/)**　·　**[Demo](https://wp.xi.community/)**　·　**[Source](https://github.com/rurumiru/wordpress-novel-themes)**　·　**[Author guide](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/authoring.md)**　·　**[Packages](https://github.com/rurumiru/wordpress-novel-themes/releases/latest)**
 
 </div>
 
-## `03`  More projects
+<details>
+<summary><b>WordPress · themes, plugins and migration</b></summary>
+
+The 3.1 beta in the source tree includes **XI Editorial** for publication checks and **XI Shelves** for custom reading lists. The ZIP release has its own version.
+
+[Setup](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/install.md) · [Import](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/import.md) · [Plugins](https://github.com/rurumiru/wordpress-novel-themes/tree/main/plugins) · [Updates](https://xi.community/updates/) · [Rankings](https://xi.community/ranking/)
+
+</details>
+
+## 03　[Rurumi ↗](https://github.com/rurumiru/novel-site-platform)　·　Laravel
+
+**Livewire · Filament · PostgreSQL**　A library with collaborative publishing and an administration panel. The screenshot shows the development preview. The repository explains which features are in the public branch.
+
+[![Rurumi](./assets/rurumi-preview.jpg)](https://github.com/rurumiru/novel-site-platform)
+
+<div align="center">
+
+**[Project](https://github.com/rurumiru/novel-site-platform)**　·　**[Screenshots](https://github.com/rurumiru/novel-site-platform/tree/main/docs/screens)**　·　**[EN](https://github.com/rurumiru/novel-site-platform/blob/main/README.md)**　·　**[RU](https://github.com/rurumiru/novel-site-platform/blob/main/README_RU.md)**　·　**[PT-BR](https://github.com/rurumiru/novel-site-platform/blob/main/README_PT_BR.md)**
+
+</div>
+
+## 04　More projects
 
 | Project | What you can do with it |
 |:--|:--|
+| **[Баксилиб](https://ba.xi.community/catalog)** | Browse web novels and original stories in Russian. [Project notes](https://github.com/rurumiru/baxilib) |
 | **[Chapter Cannon](https://github.com/rurumiru/ChapterCannon)** | Publish chapters in batches on tl.rulate.ru and calculate prices by text length. |
 | **[Novel Reader UI](https://github.com/rurumiru/novel-reader-ui)** | Try three reading themes and keep typography settings between visits. |
-| **[Joomla Novels](https://github.com/rurumiru/Joomla-Novel-Themes-Plugins)** | Set up a fiction library with Joomla themes and plugins. |
+| **[BEAM Control Panel](https://github.com/rurumiru/BEAM-Control-Panel)** | Manage Linux servers and watch LiveView metrics. |
 | **[Longhand](https://github.com/rurumiru/longhand-blog)** | Turn Markdown posts into a static blog with GitHub Actions. |
 | **[Craftlane](https://github.com/rurumiru/Craftlane)** | Organize freelance work around contracts, milestones and payments. |
 | **[Wrenhouse Coffee](https://github.com/rurumiru/wrenhouse-coffee)** | Explore a café website built with plain HTML, CSS and JavaScript. |
 
 [All repositories →](https://github.com/rurumiru?tab=repositories)
 
-## `04`  Tools & implementation
+## 05　How I build
 
-![PHP](https://img.shields.io/badge/PHP-57418B?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-57418B?style=flat-square&logo=laravel&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-57418B?style=flat-square&logo=wordpress&logoColor=white) ![Filament](https://img.shields.io/badge/Filament-57418B?style=flat-square&logo=filament&logoColor=white)
+| Layer | Tools and responsibilities |
+| --- | --- |
+| Publishing | Joomla, WordPress, Laravel, Filament, Livewire. Editorial roles, drafts and release workflows. |
+| Interfaces | JavaScript, React, Next.js, responsive typography and accessible reading controls. |
+| Data | PostgreSQL, MySQL, SQLite and Redis. Reading history, chapter access and queues. |
+| Operations | Linux, Nginx, PHP-FPM, Docker and GitHub Actions. Packaging, migrations and browser checks. |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-863F69?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-863F69?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-863F69?style=flat-square&logo=next.js&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-863F69?style=flat-square&logo=livewire&logoColor=white)
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-245469?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-245469?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-245469?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-245469?style=flat-square&logo=sqlite&logoColor=white)
-
-<details>
-<summary><b>&nbsp;Laravel &amp; WordPress</b></summary>
-
-<br>
-
-- Laravel 12 on PHP 8.2+: Eloquent, policies, queues, form requests, a real service layer, Blade + Livewire.
-- **Filament 3** admin panels; `spatie/laravel-permission` for roles, permissions and staff scopes.
-- Money paths done carefully: purchases, subscriptions, donations, payouts and withdrawals on a
-  ledger, not on a balance column.
-- Media and formats: Intervention Image, Flysystem to S3, DOCX/EPUB/FB2 import and export.
-- WordPress as a platform, not a blog: custom post types, taxonomies, `WP_Query` tuning, roles and
-  capabilities, REST endpoints, i18n — and themes that install by upload, with **zero npm and no build step**.
-
-</details>
-
-<details>
-<summary><b>&nbsp;Next.js &amp; the front end</b></summary>
-
-<br>
-
-- Next.js 16 / React 19: App Router, server components, route handlers, streaming, middleware.
-- Auth without a vendor: `argon2` + `iron-session`, device/session tracking, e-mail confirmation flows.
-- Prisma over PostgreSQL, `zod` at every boundary, S3 presigned uploads, MaxMind GeoIP for
-  territory rules, TipTap editors, Radix UI + Tailwind design systems.
-- Readers built for people who read for hours: multiple themes, persisted typography,
-  text-to-speech, glossary popovers, keyboard navigation and no layout shift.
-
-</details>
-
-<details>
-<summary><b>&nbsp;Databases</b></summary>
-
-<br>
-
-- **PostgreSQL** by default: schema design, migrations, composite and partial indexes, full-text
-  search, JSONB where it earns its place, and job queues that live in the database.
-- **MySQL / MariaDB** wherever WordPress lives — including the query plans behind large catalogues.
-- **SQLite** for single-node and demo installs; **Redis** for cache and sessions when it pays for itself.
-- Schemas at real scale: 118 Prisma models on one platform, 89 migrations and 52 Eloquent models on another.
-- I review the SQL generated by Eloquent and Prisma.
-
-</details>
-
-## `05`  GitHub activity
+## 06　GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake-dark.svg">
