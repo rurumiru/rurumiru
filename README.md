@@ -1,104 +1,71 @@
-![rurumiru · Reading and publishing platforms](./assets/pulse/city.svg)
+![rurumiru · Web developer for reading and publishing platforms](./assets/ink/cover.svg)
 
-<p align="center"><a href="https://github.com/rurumiru/rurumiru/blob/main/README_RU.md"><img width="32%" src="./assets/pulse/ru.svg" alt="Русский"></a> <a href="https://github.com/rurumiru?tab=repositories"><img width="32%" src="./assets/pulse/repos.svg" alt="Projects"></a> <a href="https://t.me/licht_re"><img width="32%" src="./assets/pulse/telegram.svg" alt="Telegram"></a></p>
+<p align="center"><a href="https://github.com/rurumiru/rurumiru/blob/main/README_RU.md"><img width="32%" src="./assets/ink/lang.svg" alt="Русский"></a> <a href="https://github.com/rurumiru?tab=repositories"><img width="32%" src="./assets/ink/projects.svg" alt="All projects"></a> <a href="https://t.me/licht_re"><img width="32%" src="./assets/ink/telegram.svg" alt="Telegram · @licht_re"></a></p>
 
-I build **web novel platforms**. I design the editor a translator uses at midnight and the reader someone opens on their phone on the way to work.
+I build **web novel and manga platforms**. I like working on both ends of a chapter’s journey, from the draft a translator can recover to the page a reader reopens on a different device.
 
-[![JoXI · JOOMLA 6](./assets/pulse/work0.svg)](https://jo.xi.community/)
+<a href="https://wp.xi.community/?lang=en"><img width="100%" src="./assets/ink/work01.svg" alt="XI Novels · WordPress · 3.1 Beta 7"></a>
 
-<div align="center">
-
-**[Catalog](https://jo.xi.community/index.php?s=catalog)**　·　**[Try the reader](https://jo.xi.community/index.php?s=read&b=2&c=1)**　·　**[Source](https://github.com/rurumiru/joomla-modern-novel-platform)**　·　**[Install guide](https://github.com/rurumiru/joomla-modern-novel-platform/blob/main/docs/INSTALL.md)**　·　**[Download ZIP](https://github.com/rurumiru/joomla-modern-novel-platform/releases/latest)**
-
-</div>
+<p align="center"><a href="https://wp.xi.community/?lang=en"><b>Demo</b></a>　·　<a href="https://wp.xi.community/help/?lang=en"><b>Help</b></a>　·　<a href="https://github.com/rurumiru/wordpress-novel-themes"><b>Source</b></a>　·　<a href="https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/install.md"><b>Install</b></a>　·　<a href="https://github.com/rurumiru/wordpress-novel-themes/releases/download/v3.1.0-beta.7/xin-v2-3.1.0-beta.7.zip"><b>Theme ZIP</b></a>　·　<a href="https://github.com/rurumiru/wordpress-novel-themes/releases/tag/v3.1.0-beta.7"><b>Beta 7</b></a></p>
 
 <details>
-<summary><b>Inside JoXI · writing and reading</b></summary>
+<summary><b>Inside XI Novels · reader, studio and multilingual demo</b></summary>
 
-**PHP · PostgreSQL · TinyMCE**　A translator can restore a previous version of a draft, check the formatted text and publish the next chapter. A reader can adjust the page, save a series and pick it up on another device.
+**WordPress · PHP · Tailwind CSS 4**. Narrow the catalog by genre, author or chapter count. Save a series to a shelf or check when the next chapter opens. Authors and translators manage chapters, a glossary and release dates from the front end.
 
-| Chapter editor | Reader settings |
+[Русский](https://wp.xi.community/?lang=ru) · [English](https://wp.xi.community/?lang=en) · [Português](https://wp.xi.community/?lang=pt) · [Author guide](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/authoring.md) · [Import](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/import.md) · [Project site](https://rurumiru.github.io/wordpress-novel-themes/index.html) · [xi.community](https://xi.community/novels/)
+
+</details>
+
+<a href="https://jo.xi.community/"><img width="100%" src="./assets/ink/work02.svg" alt="JoXI · Joomla 6 · PostgreSQL"></a>
+
+<p align="center"><a href="https://jo.xi.community/index.php?s=catalog"><b>Catalog</b></a>　·　<a href="https://jo.xi.community/index.php?s=read&amp;b=2&amp;c=1"><b>Try the reader</b></a>　·　<a href="https://github.com/rurumiru/joomla-modern-novel-platform"><b>Source</b></a>　·　<a href="https://github.com/rurumiru/joomla-modern-novel-platform/blob/main/docs/INSTALL.md"><b>Setup</b></a>　·　<a href="https://github.com/rurumiru/joomla-modern-novel-platform/releases/latest"><b>Download</b></a></p>
+
+<details>
+<summary><b>JoXI · from a chapter draft to the reader</b></summary>
+
+**Joomla 6 · PHP · PostgreSQL · TinyMCE**. The Russian demo includes 12 books and 56 chapters. The editor keeps a revision history and a local recovery copy. The screenshots show a test account.
+
+| Editing a chapter | Reading preferences |
 | --- | --- |
-| [![TinyMCE](./assets/jo-editor.jpg)](https://github.com/rurumiru/joomla-modern-novel-platform) | [![Aa](./assets/jo-reader.jpg)](https://jo.xi.community/index.php?s=read&b=2&c=1) |
-
-The demo includes 12 books and 56 chapters in Russian. The editor keeps ten previous text versions on the server and a recovery copy in the current browser.
+| ![Editor](./assets/jo-editor.jpg) | ![Reader](./assets/jo-reader.jpg) |
 
 </details>
 
-[![XI Novels · WORDPRESS](./assets/pulse/work1.svg)](https://xi.community/)
+<p align="center"><a href="https://novel.xi.community/language/en"><img width="49%" src="./assets/ink/work03.svg" alt="Novel XI · Next.js"></a> <a href="https://ghost.xi.community/"><img width="49%" src="./assets/ink/work04.svg" alt="Ghost Novels · Ghost 6"></a></p>
 
-<div align="center">
+**[Novel XI](https://github.com/rurumiru/Novel-XI)**　A public beta for reading, translating and publishing [novels](https://novel.xi.community/language/en?next=/catalog) and [manga](https://novel.xi.community/language/en?next=/manga). Built with Next.js, React, Node.js and PostgreSQL.
 
-**[Live library](https://xi.community/novels/)**　·　**[Demo](https://wp.xi.community/)**　·　**[Source](https://github.com/rurumiru/wordpress-novel-themes)**　·　**[Author guide](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/authoring.md)**　·　**[Packages](https://github.com/rurumiru/wordpress-novel-themes/releases/latest)**
+**[Ghost Novels](https://github.com/rurumiru/Ghost-Novel-Platform)**　A [Ghost 6 theme](https://github.com/rurumiru/Ghost-Novel-Platform/blob/main/STOCK.md) for books and an editorial blog. An optional [server extension](https://github.com/rurumiru/Ghost-Novel-Platform/blob/main/server/DOCKER.md) adds team translation.
 
-</div>
+<a href="https://github.com/rurumiru/novel-site-platform"><img width="100%" src="./assets/ink/work05.svg" alt="Rurumi · local development preview"></a>
 
-<details>
-<summary><b>WordPress · themes, plugins and migration</b></summary>
+<p align="center"><a href="https://github.com/rurumiru/novel-site-platform"><b>Original source</b></a>　·　<a href="https://github.com/rurumiru/novel-site-platform/tree/main/docs/screens"><b>Screenshots</b></a>　·　<a href="https://github.com/rurumiru/novel-site-platform/blob/main/README.md"><b>EN</b></a>　·　<a href="https://github.com/rurumiru/novel-site-platform/blob/main/README_RU.md"><b>RU</b></a>　·　<a href="https://github.com/rurumiru/novel-site-platform/blob/main/README_PT_BR.md"><b>PT-BR</b></a></p>
 
-**XIN-V2 · PHP · RU / EN / PT-BR**　A theme and plugins for editorial teams. Authors publish from the front end, contributors send drafts for review, and editors spot missing material before a book goes live.
+The screenshot shows my local **Laravel · Livewire · Filament** build. The public branch contains the original application. The project README covers the changes in the preview.
 
-The 3.1 beta in the source tree includes **XI Editorial** for publication checks and **XI Shelves** for custom reading lists. The ZIP release has its own version.
+![PHP · React · Next.js · Tailwind CSS · PostgreSQL · Elixir · Linux · Docker · LiveView · Node.js](./assets/ink/stack.svg)
 
-[Setup](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/install.md) · [Import](https://github.com/rurumiru/wordpress-novel-themes/blob/main/docs/import.md) · [Plugins](https://github.com/rurumiru/wordpress-novel-themes/tree/main/plugins) · [Updates](https://xi.community/updates/) · [Rankings](https://xi.community/ranking/)
+## More from my workbench
 
-</details>
-
-[![Rurumi · LARAVEL](./assets/pulse/work2.svg)](https://github.com/rurumiru/novel-site-platform)
-
-<div align="center">
-
-**[Project](https://github.com/rurumiru/novel-site-platform)**　·　**[Screenshots](https://github.com/rurumiru/novel-site-platform/tree/main/docs/screens)**　·　**[EN](https://github.com/rurumiru/novel-site-platform/blob/main/README.md)**　·　**[RU](https://github.com/rurumiru/novel-site-platform/blob/main/README_RU.md)**　·　**[PT-BR](https://github.com/rurumiru/novel-site-platform/blob/main/README_PT_BR.md)**
-
-</div>
-
-<details>
-<summary><b>About this preview</b></summary>
-
-**Livewire · Filament · PostgreSQL**　A library with collaborative publishing and an administration panel. The screenshot shows the development preview. The repository explains which features are in the public branch.
-
-</details>
-
-## More projects
-
-| Project | What you can do with it |
-|:--|:--|
-| **[Баксилиб](https://ba.xi.community/catalog)** | Browse web novels and original stories in Russian. [Project notes](https://github.com/rurumiru/baxilib) |
-| **[Chapter Cannon](https://github.com/rurumiru/ChapterCannon)** | Publish chapters in batches on tl.rulate.ru and calculate prices by text length. |
-| **[Novel Reader UI](https://github.com/rurumiru/novel-reader-ui)** | Try three reading themes and keep typography settings between visits. |
-| **[BEAM Control Panel](https://github.com/rurumiru/BEAM-Control-Panel)** | Manage Linux servers and watch LiveView metrics. |
-| **[Longhand](https://github.com/rurumiru/longhand-blog)** | Turn Markdown posts into a static blog with GitHub Actions. |
-| **[Craftlane](https://github.com/rurumiru/Craftlane)** | Organize freelance work around contracts, milestones and payments. |
-| **[Wrenhouse Coffee](https://github.com/rurumiru/wrenhouse-coffee)** | Explore a café website built with plain HTML, CSS and JavaScript. |
-
-[All repositories →](https://github.com/rurumiru?tab=repositories)
-
-![Development tools](./assets/pulse/stack.svg)
-
-<details>
-<summary><b>How I build</b></summary>
-
-| Layer | Tools and responsibilities |
+| Project | What it does |
 | --- | --- |
-| Publishing | Joomla, WordPress, Laravel, Filament, Livewire. Editorial roles, drafts and release workflows. |
-| Interfaces | JavaScript, React, Next.js, responsive typography and accessible reading controls. |
-| Data | PostgreSQL, MySQL, SQLite and Redis. Reading history, chapter access and queues. |
-| Operations | Linux, Nginx, PHP-FPM, Docker and GitHub Actions. Packaging, migrations and browser checks. |
+| [**Баксилиб**](https://ba.xi.community/catalog) | A Russian library of light novels and original stories. [Project notes](https://github.com/rurumiru/baxilib) |
+| [**Chapter Cannon**](https://github.com/rurumiru/ChapterCannon) | Batch uploads, duplicate checks and chapter pricing by text length. |
+| [**Novel Reader UI**](https://github.com/rurumiru/novel-reader-ui) | Three reading themes with saved typography preferences. [Try it](https://rurumiru.github.io/novel-reader-ui/) |
+| [**BEAM Control Panel**](https://github.com/rurumiru/BEAM-Control-Panel) | Linux server management and real-time metrics in LiveView. |
+| [**Craftlane**](https://github.com/rurumiru/Craftlane) | A Phoenix marketplace for freelance contracts, milestones and payments. |
+| [**Longhand**](https://github.com/rurumiru/longhand-blog) | A Markdown generator that publishes a [blog](https://rurumiru.github.io/longhand-blog/) through GitHub Actions. |
+| [**Wrenhouse Coffee**](https://github.com/rurumiru/wrenhouse-coffee) | A [café site](https://rurumiru.github.io/wrenhouse-coffee/) built with plain HTML, CSS and JavaScript. |
 
-</details>
+<details>
+<summary><b>GitHub activity</b></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake.svg">
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake.svg" width="100%">
+  <img alt="GitHub contributions" src="https://raw.githubusercontent.com/rurumiru/rurumiru/output/snake.svg" width="100%">
 </picture>
 
----
+</details>
 
-<div align="center">
-
-**Working on a reading platform?**
-
-**[Telegram · @licht_re](https://t.me/licht_re)** &nbsp; · &nbsp; **[xi.community](https://xi.community/)**
-
-</div>
+<a href="https://t.me/licht_re"><img width="100%" src="./assets/ink/end.svg" alt="Have a project in mind? Telegram @licht_re"></a>
